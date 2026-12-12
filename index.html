@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ayoola Rolland Abimbola | Developer and Designer</title>
+<meta name="description" content="Portfolio of Ayoola Rolland Abimbola: front end and back end developer, graphic designer and video editor.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0c1118; --panel:#131a24; --line:#243040;
+  --text:#ece7dc; --muted:#a3adba; --brass:#d2ad6a;
+  --serif:'Instrument Serif',Georgia,serif; --sans:'DM Sans',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:5;background:rgba(12,17,24,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+nav b{font-family:var(--serif);font-weight:400;font-size:22px}
+nav ul{display:flex;gap:26px;list-style:none;font-size:15px}
+nav a{text-decoration:none;color:var(--muted)}
+nav a:hover{color:var(--text)}
+
+.hero{padding:72px 0 88px}
+.hero .wrap{display:grid;grid-template-columns:1.3fr 1fr;gap:56px;align-items:center}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(46px,8vw,92px);line-height:1;letter-spacing:-.01em}
+.hero h1 span{display:block;font-style:italic;color:var(--brass)}
+.hero p{margin-top:28px;max-width:46ch;color:var(--muted);font-size:19px}
+.hero .cta{margin-top:34px;display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:500;font-size:15px;border:1px solid var(--line);transition:border-color .2s,background .2s}
+.btn:hover{border-color:var(--brass)}
+.btn.main{background:var(--brass);color:#16120a;border-color:var(--brass)}
+.btn.main:hover{background:#e0bf82}
+.photo{border-radius:200px 200px 14px 14px;overflow:hidden;border:1px solid var(--line);aspect-ratio:4/5;background:var(--panel)}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.hero .wrap>*{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.hero .photo{animation-delay:.15s}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+
+section{padding:76px 0;border-top:1px solid var(--line)}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(34px,5vw,52px);line-height:1.1;margin-bottom:34px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.cols p+p{margin-top:16px}
+p.lead{color:var(--muted);max-width:60ch}
+h3{font-family:var(--serif);font-weight:400;font-size:26px;line-height:1.2}
+.small{color:var(--muted);font-size:15px}
+
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:36px}
+.skills h3{margin-bottom:10px}
+.skills p{color:var(--muted)}
+
+.job{display:grid;grid-template-columns:200px 1fr;gap:24px;padding:22px 0;border-bottom:1px solid var(--line)}
+.job:first-of-type{padding-top:0}
+.job .small{padding-top:6px}
+
+.proj{display:grid;grid-template-columns:1fr auto;gap:12px 40px;padding:34px 0;border-bottom:1px solid var(--line);align-items:start}
+.proj:first-of-type{padding-top:0}
+.proj h3{font-size:34px}
+.proj p{color:var(--muted);max-width:62ch;margin-top:10px}
+.proj .tech{margin-top:12px;font-size:14px;color:var(--brass)}
+.proj .note{margin-top:10px;font-size:14px;color:var(--muted);border-left:2px solid var(--brass);padding-left:12px;max-width:62ch}
+.links{display:flex;gap:10px;flex-wrap:wrap;padding-top:8px}
+.proj:hover h3{color:var(--brass)}
+
+.contact a.big{font-family:var(--serif);font-size:clamp(28px,5vw,50px);text-decoration:none;border-bottom:1px solid var(--line);display:inline-block;word-break:break-all}
+.contact a.big:hover{border-color:var(--brass)}
+.contact .rows{margin-top:30px;display:grid;gap:10px}
+.contact .rows span{display:inline-block;min-width:110px;color:var(--muted);font-size:15px}
+footer{padding:34px 0;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+
+@media(max-width:820px){
+  .hero .wrap,.cols,.skills,.proj,.job{grid-template-columns:1fr}
+  .hero{padding-top:44px}
+  .photo{max-width:340px}
+  nav ul{gap:16px;font-size:14px}
+  nav b{display:none}
+  nav .wrap{justify-content:center}
+}
+@media(prefers-reduced-motion:reduce){.hero .wrap>*{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <b>Ayoola Rolland</b>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <div>
+    <h1>Ayoola Rolland <span>Abimbola</span></h1>
+    <p>I build websites from the front end to the database, and I design the graphics and edit the video that go with them.</p>
+    <div class="cta">
+      <a class="btn main" href="#projects">See my projects</a>
+      <a class="btn" href="#contact">Get in touch</a>
+    </div>
+  </div>
+  <div class="photo"><img src="photo.jpg" alt="Portrait of Ayoola Rolland Abimbola in a pinstripe suit" width="828" height="1008"></div>
+</div></header>
+
+<section id="about"><div class="wrap cols">
+  <h2>About me</h2>
+  <div>
+    <p>I enjoy developing and I love technology. I like taking an idea from a blank screen to a working website that people can open and use.</p>
+    <p>I studied Information Systems at the Federal University of Technology Akure (FUTA) and graduated in 2026 with a Second Class Upper. I have worked as a front end and back end developer, and I take freelance projects online.</p>
+    <h3 style="margin-top:34px">Education and certificates</h3>
+    <p class="small" style="margin-top:8px">B.Sc. Information Systems, Federal University of Technology Akure (FUTA), Second Class Upper, 2026</p>
+    <p class="small" style="margin-top:8px">Front end development certificate, New Horizons Nigeria</p>
+    <p class="small" style="margin-top:8px">Back end development certificate, New Horizons Nigeria</p>
+    <p class="small" style="margin-top:8px">freeCodeCamp, web development course</p>
+  </div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <h2>What I work with</h2>
+  <div class="skills">
+    <div><h3>Development</h3><p>React, Vite, JavaScript, HTML and CSS for the front end. Node.js, Express and MongoDB for the back end. Git and GitHub for version control.</p></div>
+    <div><h3>Graphic design</h3><p>Logos, brand marks, social graphics and layouts, including art-led design work.</p></div>
+    <div><h3>Video editing</h3><p>Cutting, pacing and finishing video for social media and promotional content.</p></div>
+  </div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <div class="job"><div class="small">New Horizon</div><div><h3>Front end and back end developer</h3><p class="small">Built and maintained both the user-facing pages and the server side of web applications.</p></div></div>
+  <div class="job"><div class="small">Fiverr, Freelancer and Upwork</div><div><h3>Freelance developer and designer</h3><p class="small">Client projects in web development, graphic design and video editing.</p></div></div>
+  <div class="job"><div class="small">freeCodeCamp</div><div><h3>Web development course</h3><p class="small">Completed coursework covering web development fundamentals.</p></div></div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <h2>Projects</h2>
+
+  <article class="proj">
+    <div>
+      <h3>AureonFT</h3>
+      <p>A full-stack luxury car rental platform. Visitors browse a catalogue with a 3D car on the home page and send a rental request. Admins sign in to manage cars and approve or decline requests; approving one marks the car as unavailable.</p>
+      <div class="tech">React, Vite, Express, MongoDB Atlas</div>
+      <div class="note">The live demo shows the front end only. The Express and MongoDB back end is in the repository.</div>
+    </div>
+    <div class="links"><a class="btn main" href="https://rollandweb.github.io/aureonft/" target="_blank" rel="noopener">Live demo</a><a class="btn" href="https://github.com/Rollandweb/aureonft" target="_blank" rel="noopener">Code</a></div>
+  </article>
+
+  <article class="proj">
+    <div>
+      <h3>El-Illumi</h3>
+      <p>A website for a luxury vintage furniture brand, with Home, About, Services, Products and Contact pages. The look is built around warm tones and quiet, elegant typography to suit high-end furniture.</p>
+      <div class="tech">React, Vite, React Router, CSS</div>
+    </div>
+    <div class="links"><a class="btn main" href="https://rollandweb.github.io/El-Illumi/" target="_blank" rel="noopener">Live demo</a><a class="btn" href="https://github.com/Rollandweb/El-Illumi" target="_blank" rel="noopener">Code</a></div>
+  </article>
+
+  <article class="proj">
+    <div>
+      <h3>Artemyst Online Gallery</h3>
+      <p>An art gallery website that shows the gallery's collection online. It has an About page, a Gallery of artworks, a Curators section, a Blog, a Contact page, and a form where artists can submit their own work.</p>
+      <div class="tech">HTML, CSS, JavaScript</div>
+    </div>
+    <div class="links"><a class="btn main" href="https://rollandweb.github.io/Artemyst-Online-Gallery/" target="_blank" rel="noopener">Live demo</a><a class="btn" href="https://github.com/Rollandweb/Artemyst-Online-Gallery" target="_blank" rel="noopener">Code</a></div>
+  </article>
+
+  <article class="proj">
+    <div>
+      <h3>Cafe Aroma</h3>
+      <p>A restaurant website with a home page, an About page, and a full menu split into breakfast, lunch, dinner, drinks and desserts. Guests can make a reservation, look through a photo gallery, read the blog and contact the cafe.</p>
+      <div class="tech">HTML, CSS, JavaScript</div>
+    </div>
+    <div class="links"><a class="btn main" href="https://rollandweb.github.io/Restaurant-webApp/index.html" target="_blank" rel="noopener">Live demo</a><a class="btn" href="https://github.com/Rollandweb/Restaurant-webApp" target="_blank" rel="noopener">Code</a></div>
+  </article>
+
+  <article class="proj">
+    <div>
+      <h3>Groco</h3>
+      <p>An online grocery shopping website with a clean, friendly design. Its main feature is an auto-scrolling carousel that shows three products at a time and moves on its own.</p>
+      <div class="tech">HTML, CSS, JavaScript</div>
+    </div>
+    <div class="links"><a class="btn main" href="https://rollandweb.github.io/groceries/" target="_blank" rel="noopener">Live demo</a><a class="btn" href="https://github.com/Rollandweb/groceries" target="_blank" rel="noopener">Code</a></div>
+  </article>
+
+  <article class="proj">
+    <div>
+      <h3>Image Roulette</h3>
+      <p>A small JavaScript project built to practise carousels. It shows employee profiles one after another in a rotating, roulette-style display.</p>
+      <div class="tech">HTML, CSS, JavaScript</div>
+    </div>
+    <div class="links"><a class="btn main" href="https://rollandweb.github.io/image-roulette/" target="_blank" rel="noopener">Live demo</a><a class="btn" href="https://github.com/Rollandweb/image-roulette" target="_blank" rel="noopener">Code</a></div>
+  </article>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+  <h2>Let's work together</h2>
+  <p class="lead" style="margin-bottom:26px">I am open to developer roles and freelance work. The quickest way to reach me is by email or WhatsApp.</p>
+  <a class="big" href="mailto:rolland065@gmail.com">rolland065@gmail.com</a>
+  <div class="rows">
+    <div><span>Phone, WhatsApp</span><a href="tel:+2348105272064">08105272064</a></div>
+    <div><span>GitHub</span><a href="https://github.com/Rollandweb" target="_blank" rel="noopener">github.com/Rollandweb</a></div>
+    <div><span>LinkedIn</span><a href="https://www.linkedin.com/in/ayoola-rolland-ba6449236" target="_blank" rel="noopener">linkedin.com/in/ayoola-rolland-ba6449236</a></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">© 2026 Ayoola Rolland Abimbola</div></footer>
+
+</body>
+</html>
